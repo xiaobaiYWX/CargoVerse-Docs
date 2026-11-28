@@ -93,7 +93,7 @@
 | 条目 | 正文 | 配图：本轮保留占位，后续建议 | 走查状态 |
 | --- | --- | --- | --- |
 | [连接货柜与载具](zh_cn/vehicle_instruments/connectors.md) | 润色已同步 | 全接口匹配、编组界面和红蓝绿连接状态 | 书面完成；实机待验收 |
-| [货柜轨道与装卸](zh_cn/vehicle_instruments/handling.md) | 润色已同步 | 直轨、滑车接合面、红石覆盖和止冲器 | 书面完成；实机待验收 |
+| [机械直轨与滑车](zh_cn/vehicle_instruments/handling.md) | 润色已同步 | 直轨、滑车接合面、红石覆盖和止冲器 | 书面完成；实机待验收 |
 | [载荷、质量与配平](zh_cn/vehicle_instruments/balance.md) | 润色已同步 | 空载满载姿态对比与配平方块红石调节 | 书面完成；实机待验收 |
 | [航行引导台](zh_cn/vehicle_instruments/guidance.md) | 润色已同步 | 底部输入、侧面输出、目标复制与台面名称 | 书面完成；实机待验收 |
 | [看懂载具仪表](zh_cn/vehicle_instruments/instruments.md) | 润色已同步 | 基座四槽安装顺序、姿态速度与无数据读数 | 书面完成；实机待验收 |
