@@ -32,7 +32,7 @@
 
 世界表面 UI 用于贸易点信息柜、仓库信息柜、货柜制造台、货柜装载机、货物卸载机和许可证注册终端。已移除的旧终端不再注册显示定义、renderer 或专用控件。
 
-开发用测试设施有两个：`InstrumentTestBlock`（仪表测试方块，黑色）预览通用仪表及控件；`VehicleInstrumentTestBlock`（载具仪表测试方块，蓝色）预览真实 Sable 载具读数。两者均在载具仪表创造栏，不属于玩法终端。
+开发用测试设施有两个：`InstrumentTestBlock`（仪表测试方块，黑色）预览通用仪表及控件；`VehicleInstrumentTestBlock`（载具仪表测试方块，蓝色）预览真实 Sable 载具读数。两者只在 `-PwithTests runDevClient` 的「CargoVerse 开发夹具」创造栏提供，不属于发布版内容。
 
 通用测试面为 `592×192`，右侧包含每秒 25 单位在 `0 → 300 → 0` 往返的 `DialMeter`，以及指针最大 100、翻牌数字最大 999 的 `ClampedDialMeter` 预览。两者不是同一种数值契约，接入方式见[封装仪表组件规范](03_封装仪表组件规范.md)。
 

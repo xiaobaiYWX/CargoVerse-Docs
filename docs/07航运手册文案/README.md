@@ -1,6 +1,6 @@
-# 航运百科定位与编写规划
+# 航运百科篇目与编写规范
 
-本页是航运手册第五章“航运百科”的唯一篇目与编写入口。现有六分类、31 篇中文条目的 ID 和排序保留，正文与游戏资源同步维护。
+本页维护航运手册「航运百科」的六类篇目、正文入口与编写规则。条目 ID、排序和中文正文与游戏资源同步。
 
 ## 百科与 Ponder 的分工
 
@@ -15,7 +15,7 @@
 | 这个方块有什么用、我是否需要它 | 百科简短介绍 | 一两段用途、适用场景、必要前提和演示入口 |
 | 方块放哪、接哪一面、按哪个按钮、怎样搭建 | Ponder | 实际位置、朝向、接线、操作与直观成功反馈 |
 
-不是把所有数字都从 Ponder 删除：演示可提示完成当前操作所必需的限制，百科保留其完整解释。地图和报价界面的必要查阅步骤仍可在百科说明，避免玩家为了读规则还要反复跳教程。
+Ponder 可以提示完成当前操作所必需的限制。地图和报价界面的关键查阅步骤也可直接写在百科对应条目中。
 
 ## 条目编写规范
 
@@ -39,32 +39,32 @@
 
 | 条目 | 百科负责解释 | 已接入的 Ponder 物品入口 |
 | --- | --- | --- |
-| [第一趟航运](zh_cn/getting_started/first_delivery.md) | 自备载具、入行路线与首趟运输准备 | —；以规则说明为主，设备缺口见下文 |
-| [注册与初始蓝图](zh_cn/getting_started/registration.md) | 注册权益、初始柜名额与注销后果 | —；以规则说明为主，设备缺口见下文 |
-| [结算器与航运资金](zh_cn/getting_started/settlement.md) | VB 余额、收款容量与资金准备 | —；以规则说明为主，设备缺口见下文 |
-| [读懂航运手册](zh_cn/getting_started/handbook.md) | 六章分工、百科查阅与 Ponder 入口 | —；以规则说明为主，设备缺口见下文 |
+| [第一趟航运](zh_cn/getting_started/first_delivery.md) | 自备载具、入行路线与首趟运输准备 | — |
+| [注册与初始蓝图](zh_cn/getting_started/registration.md) | 注册权益、初始柜名额与注销后果 | — |
+| [结算器与航运资金](zh_cn/getting_started/settlement.md) | VB 余额、收款容量与资金准备 | — |
+| [读懂航运手册](zh_cn/getting_started/handbook.md) | 六章分工、百科查阅与 Ponder 入口 | — |
 
 ### 贸易与交易
 
 | 条目 | 百科负责解释 | 已接入的 Ponder 物品入口 |
 | --- | --- | --- |
-| [在贸易点买卖](zh_cn/trading/trade_points.md) | 买卖方向、货钱归属与取消边界；自然站专用演示待补 | `cargoverse:player_container_loader` |
-| [报价、库存与限额](zh_cn/trading/offers.md) | 报价单位、尾量取整、库存、额度与成交时效 | —；以规则说明为主，设备缺口见下文 |
-| [物资供应与繁荣](zh_cn/trading/supplies.md) | 供应与出售的区别、繁荣阶段与声望归属 | —；以规则说明为主，设备缺口见下文 |
-| [许可证与制造商声望](zh_cn/trading/progression.md) | 许可经验、调度点、声望及签约权益的区别 | —；以规则说明为主，设备缺口见下文 |
-| [产业物资与生产](zh_cn/trading/industrial_supplies.md) | 自产物资的用途、交易与施工材料的关系 | —；以规则说明为主，设备缺口见下文 |
+| [在贸易点买卖](zh_cn/trading/trade_points.md) | 买卖方向、货钱归属与取消边界 | `cargoverse:player_container_loader` |
+| [报价、库存与限额](zh_cn/trading/offers.md) | 报价单位、尾量取整、库存、额度与成交时效 | — |
+| [物资供应与繁荣](zh_cn/trading/supplies.md) | 供应与出售的区别、繁荣阶段与声望归属 | — |
+| [许可证与制造商声望](zh_cn/trading/progression.md) | 许可经验、调度点、声望及签约权益的区别 | — |
+| [产业物资与生产](zh_cn/trading/industrial_supplies.md) | 自产物资的用途、交易与施工材料的关系 | — |
 
 ### 货柜与运输
 
 | 条目 | 百科负责解释 | 已接入的 Ponder 物品入口 |
 | --- | --- | --- |
-| [货物与货柜](zh_cn/containers/cargo.md) | 三类介质、件／组／mB／只／舱位与容量 | —；以规则说明为主，设备缺口见下文 |
-| [从蓝图到货柜](zh_cn/containers/blueprints.md) | 打印资格与施工资格、费用和材料；打印机专用演示待补 | `cargoverse:cargo_builder` |
-| [装载区域与货柜识别](zh_cn/containers/loading_area.md) | 区域与选柜规则、扫描成功不等于成交；自然站专用演示待补 | —；以规则说明为主，设备缺口见下文 |
-| [运输条件与选柜](zh_cn/containers/protection.md) | 货物条件如何对应货柜保护、损耗与选柜 | —；以规则说明为主，设备缺口见下文 |
+| [货物与货柜](zh_cn/containers/cargo.md) | 三类介质、件／组／mB／只／舱位与容量 | — |
+| [从蓝图到货柜](zh_cn/containers/blueprints.md) | 打印资格与施工资格、费用和材料 | `cargoverse:cargo_builder` |
+| [装载区域与货柜识别](zh_cn/containers/loading_area.md) | 区域与选柜规则、扫描成功不等于成交 | — |
+| [运输条件与选柜](zh_cn/containers/protection.md) | 货物条件如何对应货柜保护、损耗与选柜 | — |
 | [液体运输](zh_cn/containers/fluids.md) | 精确流体、组件、尾量与液体交接限制 | `cargoverse:automatic_cargo_loader` |
 | [生物运输](zh_cn/containers/living.md) | 物种与个体准入、舱位、生命与释放环境 | `cargoverse:enclosure_core` |
-| [货柜状态与常见问题](zh_cn/containers/inspection.md) | PDA 状态解释、损耗排查与不可逆清空 | —；以规则说明为主，设备缺口见下文 |
+| [货柜状态与常见问题](zh_cn/containers/inspection.md) | PDA 状态解释、损耗排查与不可逆清空 | — |
 
 ### 经营贸易点
 
@@ -81,10 +81,10 @@
 
 | 条目 | 百科负责解释 | 已接入的 Ponder 物品入口 |
 | --- | --- | --- |
-| [找到目的地](zh_cn/map_and_navigation/destination.md) | 已知地点、信息卡与地图商品信息 | —；以规则说明为主，设备缺口见下文 |
-| [设定个人导航](zh_cn/map_and_navigation/personal_navigation.md) | 个人目标、维度、显示反馈与清除 | —；以规则说明为主，设备缺口见下文 |
+| [找到目的地](zh_cn/map_and_navigation/destination.md) | 已知地点、信息卡与地图商品信息 | — |
+| [设定个人导航](zh_cn/map_and_navigation/personal_navigation.md) | 个人目标、维度、显示反馈与清除 | — |
 | [航标与已知地点](zh_cn/map_and_navigation/beacons.md) | 广播与已知资料的区别、固定坐标与营业时效 | `cargoverse:player_trade_beacon` |
-| [规划一条运输路线](zh_cn/map_and_navigation/routes.md) | 实际价差、交付额度、回程与航程风险 | —；以规则说明为主，设备缺口见下文 |
+| [规划一条运输路线](zh_cn/map_and_navigation/routes.md) | 实际价差、交付额度、回程与航程风险 | — |
 
 ### 载具与仪表
 
@@ -96,24 +96,16 @@
 | [航行引导台](zh_cn/vehicle_instruments/guidance.md) | 个人与载具目标独立、控制边界与驾驶责任 | `cargoverse:navigation_guide` |
 | [看懂载具仪表](zh_cn/vehicle_instruments/instruments.md) | 姿态、速度、气压与航迹偏差的读数含义 | `cargoverse:vehicle_instrument_base` |
 
-## 当前交付与后续缺口
-
-2026-11-30 定位调整已落实：精简 10 篇设备相关正文，并调整 7 篇关联条目；共 16 个 Ponder 链接。外部文案与游戏资源同步，新增统一 Ponder 链接支持，保留既有六分类与 31 个条目 ID。其余规则篇继续作为经济、地图、计量、运输和权限说明，不为凑演示而改成设备教程。
-
-自然站的出售／收购／物资供应终端、注册终端、蓝图打印机及 PDA 的独立使用演示仍需后续制作。组装演示只说明如何搭建设备，不视为已有使用教程。相关正文暂保留最低必要说明；玩家贸易点演示只标为玩家设备入口，不冒充自然站演示。
-
-图片按用户要求全部保留分类占位图，不要求进入游戏截图。后续可以按分类继续润色与补充规则算例；专用配图和英文翻译另行安排。现有英文旧稿仍待同步，不计入中文完成范围。
+专用演示与翻译的后续工作见[待完成事项](<../90设计草案/待完成事项清单.md#终端仪表与交互调整>)。
 
 ## 校验与维护
 
 每次编辑同时修改本目录 `zh_cn/` 与模组 `assets/cargoverse/handbook/entries/zh_cn/` 的同路径正文。条目内容以当前实现为准，组件手册继续作为开发与维护参考，不再直接照搬成玩家百科。
 
-本轮自动验证覆盖正文解析、分页与命中区、条目链接、图片资源、文本预算和 Ponder 链接类型传递；另对照实际 Ponder 注册与物品 ID 核对正文入口，核验 31 篇中文双份一致。运行：
+维护时检查正文解析、分页、命中区、条目链接、图片和 Ponder 跳转。以下命令用于定向校验。
 
 `gradlew.bat -PwithTests test --tests 'cn.or15.cargoverse.client.handbook.*' --tests 'cn.or15.cargoverse.client.screen.PlayerShippingProfileEncyclopediaPageTest'`
 
-游戏内演示打开与返回、真实字体排版、分页和完整业务流程尚未验收；编译和静态检查不替代实际操作。当前不进入游戏截图，也不把占位配图记为已完成配图。
-
-2026-11-30 校验：相关百科与目录测试 37 项通过；31 篇双份正文一致，70 条百科链接有效，16 条 Ponder 入口均对应已注册的使用演示物品；31 处分类占位图存在。从启航条目的交叉链接可到达全部正文。
+客户端验收覆盖实际字体、分页及 Ponder 打开与返回。
 
 [制作语法](../06制作与开发/资源制作/航运百科/02_Markdown与自动排版.md) · [条目模板](../06制作与开发/资源制作/航运百科/03_条目模板.md) · [组件手册](../03组件手册/README.md) · [文档中心](../README.md)
