@@ -1,3 +1,4 @@
+# 当前仓库已合并至主工程仓库[主工程文档](https://github.com/xiaobaiYWX/CargoVerse-NeoForge-1.21.1/blob/main/doc/README.md)
 # CargoVerse（万物在途）
 
 这是 CargoVerse **1.0.0-beta.1**（Minecraft NeoForge 1.21.1）的第一版正式文档基线。
