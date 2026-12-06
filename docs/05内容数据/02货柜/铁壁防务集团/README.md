@@ -4,8 +4,8 @@
 
 | 系列 | 代号 | 正式规格 | 模板状态 |
 | --- | --- | --- | --- |
-| [Sentinel 保护货柜](Sentinel 保护货柜/README.md) | `sentinel` | S／M／L／X | 正式型号均已接入 |
-| [Fortress 重型防护柜](Fortress 重型防护柜/README.md) | `fortress` | XL | 正式型号均已接入 |
-| [Rampart 哨勤货柜](Rampart 哨勤货柜/README.md) | `rampart` | S | 正式型号均已接入；初始系列 |
+| [Sentinel 保护货柜](<Sentinel 保护货柜/README.md>) | `sentinel` | S／M／L／X | 正式型号均已接入 |
+| [Fortress 重型防护柜](<Fortress 重型防护柜/README.md>) | `fortress` | XL | 正式型号均已接入 |
+| [Rampart 哨勤货柜](<Rampart 哨勤货柜/README.md>) | `rampart` | S | 正式型号均已接入；初始系列 |
 
 [货柜总目录](../README.md)

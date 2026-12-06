@@ -33,10 +33,7 @@ PDA 提供货柜状态查看和受权限限制的清空操作。柜体防护、�
 
 ## 实现与维护边界
 
-- 服务端访问、会话与清空操作由 `CargoInspectionService` 处理；HUD 和详情都由 `CargoInspectionProjection` 生成只读投影，数值仪表使用 `CargoInspectionGauges`，不从格式化字符串反推数值。
-- 客户端分为交互屏幕、`CargoInspectionAtlas` 图块裁剪、`CargoInspectionLayout` 布局/命中、`CargoInspectionRenderer` 仪表/能力绘制。背景固定布局与清空按钮命中范围使用同一图集坐标。窗口重排会取消正在进行的长按。
-- 能力名称直接传输翻译键和等级参数，图案与说明在能力条目变化时准备；旧文字 HUD 回包和空兼容分支已删除。网络版本见[统一数据契约](<../../02系统规则/货物与货柜/07_运行时与存档.md#当前数据契约>)，不改变资产存档格式。
-- 回归覆盖固定底图布局、滚动及按钮命中、DTO 参数边界、数值定位、最近一次致损撞击持久化与装载重置；服务端 GameTest 使用 `cargoverse_inspection` 和 `cargoverse_transport` 命名空间验证实际交互与运输。
+源码与维护说明见[工程文档](https://github.com/xiaobaiYWX/CargoVerse-NeoForge-1.21.1/blob/main/doc/%E5%BC%80%E5%8F%91%E5%AE%9E%E7%8E%B0/%E8%B4%A7%E6%9F%9C/%E8%B4%A7%E7%AE%B1%E4%BF%A1%E6%81%AFPDA.md)。
 
 ## 长按清空货物
 

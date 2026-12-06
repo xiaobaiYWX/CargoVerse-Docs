@@ -4,8 +4,8 @@
 
 | 系列 | 代号 | 正式规格 | 模板状态 |
 | --- | --- | --- | --- |
-| [Crucible 样品液罐](Crucible 样品液罐/README.md) | `crucible` | M／L | 正式型号均已接入 |
-| [Explorer 环境样品柜](Explorer 环境样品柜/README.md) | `explorer` | S／M／L | 正式型号均已接入 |
-| [Scout 勘察货柜](Scout 勘察货柜/README.md) | `scout` | S | 正式型号均已接入；初始系列 |
+| [Crucible 样品液罐](<Crucible 样品液罐/README.md>) | `crucible` | M／L | 正式型号均已接入 |
+| [Explorer 环境样品柜](<Explorer 环境样品柜/README.md>) | `explorer` | S／M／L | 正式型号均已接入 |
+| [Scout 勘察货柜](<Scout 勘察货柜/README.md>) | `scout` | S | 正式型号均已接入；初始系列 |
 
 [货柜总目录](../README.md)

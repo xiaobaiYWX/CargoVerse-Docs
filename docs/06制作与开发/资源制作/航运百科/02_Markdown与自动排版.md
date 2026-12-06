@@ -152,12 +152,6 @@ icon: minecraft:chest
 
 ## 7. 实现与验收边界
 
-资源生命周期与按需缓存由 `HandbookClient` 管理；`HandbookLibrary` 负责语言及目录；`HandbookMarkdown` 和不可变 `HandbookDocument` 负责内容；`HandbookTextLayout`、`HandbookPaginator`、`HandbookLayout` 负责测量与分页；`HandbookArticleReader` 和 `HandbookReadingState` 负责阅读交互。其他章节不改为 Markdown。
+制作时可用 F8 查看页面边界、条目 ID 与来源行号。超限、缺图与无效链接的处理见[制作检查](<01_资源与条目制作.md#制作检查>)。请在游戏内按目标语言和界面缩放检查可读性。
 
-稳定渲染帧不重新解析、折行或分页；资源、语言、字体变化才使缓存失效。正文只读取客户端资源，不访问内容指定的本机文件、不联网、不执行脚本，也不写交易、导航或物理状态。图片按阅读需要测量并验证，不提前解码全库大图；正文与放大层使用同一纹理资源。
-
-超限、缺图、无效链接、错误页和日志预算以[制作流程](<01_资源与条目制作.md#制作检查>)为准。F8 提供页面/块边界、条目 ID 和来源行号。已支持的语法、错误隔离、文字保留、图文分页、链接命中和资源回退有自动测试；真实字体、GUI 缩放与截图可读性仍需游戏内验收。
-
-当前已支持跳转现有 Ponder 演示；未接入搜索、任务解锁、阅读奖励或联网百科。后续新增能力必须统一修改解析/排版规则和制作文档，不以单篇专用 Java 修补布局。
-
-[返回航运手册与玩家档案](<../../../02系统规则/玩家档案/README.md>)
+源码与维护说明见[工程文档](https://github.com/xiaobaiYWX/CargoVerse-NeoForge-1.21.1/blob/main/doc/%E5%BC%80%E5%8F%91%E5%AE%9E%E7%8E%B0/%E8%88%AA%E8%BF%90%E7%99%BE%E7%A7%91.md)。

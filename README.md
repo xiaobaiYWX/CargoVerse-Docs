@@ -6,6 +6,6 @@
 - [玩家入门与选柜](docs/01玩法指南/README.md)
 - [组件安装与操作](docs/03组件手册/README.md)
 - [系统规则、数据规范与内容目录](docs/README.md)
-- [制作、开发与运维](docs/06制作与开发/README.md)
+- [整合包制作与配置](docs/06制作与开发/README.md)
 
-模组源码与发布位于 [CargoVerse-NeoForge-1.21.1](https://github.com/xiaobaiYWX/CargoVerse-NeoForge-1.21.1)。
+源码入口、构建测试、性能排查和发布维护见[主工程文档](https://github.com/xiaobaiYWX/CargoVerse-NeoForge-1.21.1/blob/main/doc/README.md)。
